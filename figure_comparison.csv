@@ -1,0 +1,13 @@
+figure,element,figure_value,file_value,difference,readout
+Figure 1,small teams (2-10 members) mean,3.88,3.75,+0.13,"bar top read off the image, +/-0.01; label printed 3.89"
+Figure 1,small teams (2-10 members) SEM,0.033,0.029,+0.004,"half the error bar read off the image, +/-0.005"
+Figure 1,small teams (2-10 members) n,441,438,+3,printed under the bar
+Figure 1,large teams (11+ members) mean,3.46,3.66,-0.20,"bar top read off the image, +/-0.01; label printed 3.47"
+Figure 1,large teams (11+ members) SEM,0.047,0.036,+0.011,"half the error bar read off the image, +/-0.005"
+Figure 1,large teams (11+ members) n,294,297,-3,printed under the bar
+Figure 2,r SLQ-SOC,0.582,0.192,+0.390,printed in the cell
+Figure 2,r SLQ-PSB,0.493,0.223,+0.270,printed in the cell
+Figure 2,r SLQ-SR,0.511,0.244,+0.267,printed in the cell
+Figure 2,r SOC-PSB,0.615,0.229,+0.386,printed in the cell
+Figure 2,r SOC-SR,0.598,0.206,+0.392,printed in the cell
+Figure 2,r PSB-SR,0.672,0.303,+0.369,printed in the cell

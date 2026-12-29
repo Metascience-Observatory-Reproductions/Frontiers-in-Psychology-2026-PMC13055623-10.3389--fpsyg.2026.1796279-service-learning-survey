@@ -338,6 +338,7 @@ cover the rest of the reproduction.
 | `compare.csv` | published, generated and diff for every cell |
 | `checks.py` | fit tightness and the article's statistics recomputed from the file |
 | `make_overlays.py` | Figures 1 and 2 compared with the file; writes `overlays/` and `figure_comparison.csv` |
+| `fetch_sources.py` | downloads the published PDF that the figure scripts read into `sources/` (public PMC Open Access copy, SHA-256 checked); the scripts call it themselves |
 | `figure_comparison.csv` | figure values vs file values |
 | `overlays/` | `figure_1_overlay.png`, `figure_2_overlay.png` |
 | `requirements.txt` | Python packages |
@@ -349,7 +350,7 @@ cover the rest of the reproduction.
 pip install -r requirements.txt
 python replay.py
 python checks.py
-python make_overlays.py   # needs the article PDF in sources/
+python make_overlays.py   # first downloads what it reads into sources/ (fetch_sources.py)
 cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
